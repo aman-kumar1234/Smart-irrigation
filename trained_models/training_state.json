@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "started_at": "2026-11-20T15:50:35.319703+00:00",
+  "rows_used": 100000,
+  "train_rows": 80000,
+  "test_rows": 20000,
+  "features": [
+    "Soil Moisture",
+    "Temperature",
+    " Soil Humidity"
+  ],
+  "completed_models": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "Extra Trees",
+    "Histogram Gradient Boosting"
+  ],
+  "total_models": 5,
+  "message": "All five classifiers trained successfully.",
+  "completed_at": "2026-11-20T15:50:39.462344+00:00",
+  "best_model": "Histogram Gradient Boosting",
+  "best_f1_on": 0.7693286090669574,
+  "success_popup_shown": true
+}
